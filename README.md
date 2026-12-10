@@ -4,7 +4,6 @@ An end-to-end data analysis project evaluating borrower credit risk and loan def
 
 ## Dataset
 
-- **Source:** [Loan Default Prediction Dataset on Kaggle](https://www.kaggle.com/datasets/nikhil1e9/loan-default) (`Loan_default.csv`)
 - **Scale:** 255,347 borrower loan records across 18 attributes (including income, loan amount, credit score, interest rate, debt-to-income ratio, loan purpose, and default status).
 
 ## Tech Stack & Project Structure
@@ -37,10 +36,3 @@ An end-to-end data analysis project evaluating borrower credit risk and loan def
 - ![Default Rate by Credit Score Tier](charts/2_default_by_credit_tier.png)
 - ![Default Rate by Loan Purpose](charts/3_default_by_purpose.png)
 - ![Correlation Heatmap](charts/4_correlation_heatmap.png)
-
-## How to Run
-
-```bash
-pip install pandas numpy matplotlib seaborn
-python analysis.py
-```
