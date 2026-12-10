@@ -1,0 +1,4 @@
+dataset/
+*.csv
+*.db
+__pycache__/
